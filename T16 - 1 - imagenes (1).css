@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Todas las imágenes */
+img {
+  width: 200px;
+  height: 140px;
+  object-fit: cover;
+  border: 2px solid black;
+  margin: 10px;
+}
+
+/* Filtros */
+.gris {
+  filter: grayscale(100%);
+}
+
+.blur {
+  filter: blur(4px);
+}
+
+.invert {
+  filter: invert(100%);
+}
+
+.saturate {
+  filter: saturate(300%);
+}
+
+.hue {
+  filter: hue-rotate(180deg);
+}
+
